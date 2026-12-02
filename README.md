@@ -48,8 +48,74 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
 
-## Conclusion:
-By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
+# **Image Analysis – Sunset Landscape**
+<img width="626" height="418" alt="image" src="https://github.com/user-attachments/assets/7558c5e4-61f1-4b69-af98-44e8385df5a4" />
 
 
-## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
+## **1. Image Analysis Table**
+
+| No. | Elements               | Analysis                                                                                                                       |
+| --- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| 1   | **Objects / Subjects** | A large green tree standing in the middle of a golden wheat field.                                                             |
+| 2   | **Color**              | Golden yellow, orange, green, blue and light cyan. Warm colors dominate the sunset, while cool blue tones appear in the sky.   |
+| 3   | **Textures**           | The wheat field has a rough, grainy texture. The tree has dense leafy textures, and the clouds have a soft, fluffy appearance. |
+| 4   | **Lighting**           | Natural sunset lighting. Golden sunlight comes from the left side, creating a warm glow and long shadows.                      |
+| 5   | **Background**         | A wide open agricultural field, distant green landscape and a colourful cloudy sky.                                            |
+| 6   | **Composition**        | The tree is placed near the centre, creating a balanced composition. The wheat field fills the foreground.                     |
+| 7   | **Reflection**         | No visible reflection because there is no water surface or mirror-like object.                                                 |
+| 8   | **Style**              | Photorealistic landscape photography with cinematic and natural colour grading.                                                |
+| 9   | **Model**              | A realistic nature and landscape photography model with high detail, natural lighting and vibrant colours.                     |
+| 10  | **Perspective**        | Wide-angle landscape perspective captured from a slightly low eye-level viewpoint.                                             |
+
+## **2. Basic Prompt**
+
+**Prompt:**
+
+"Create a beautiful natural landscape featuring a large green tree in the middle of a golden wheat field during sunset. Show a colourful sky with blue, orange and yellow clouds. Use warm golden sunlight, natural colours and realistic textures. Make the image peaceful, attractive and realistic."
+
+## **3. Refined Prompt**
+
+**Prompt:**
+
+"Generate a highly realistic landscape photograph of a beautiful green tree standing alone in the centre of a vast golden wheat field during sunset. The sky should contain a beautiful mixture of deep blue, light cyan, orange and golden-yellow clouds. Add bright golden sunlight coming from the left horizon, creating a warm atmosphere and natural shadows. Show detailed wheat textures in the foreground, dense green leaves on the tree and a distant agricultural landscape. Use balanced composition, wide-angle perspective, natural lighting, sharp details and cinematic colour grading."
+
+## **4. Style and Artistic Influence**
+
+- **Art Style:** Photorealistic landscape photography.
+- **Artistic Influence:** Cinematic nature photography.
+- **Color Palette:** Golden yellow, sunset orange, forest green, deep blue and cyan.
+- **Lighting Style:** Golden-hour lighting.
+- **Mood:** Peaceful, calm, refreshing and beautiful.
+- **Visual Quality:** High resolution, realistic details and vibrant colours.
+
+## **5. Final Refined Prompt**
+
+**Final AI Image Generation Prompt**
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/2b1f51f1-e493-4847-8b64-9890418dedb1" />
+
+
+## 6. Image Generation
+
+| Parameter | Description |
+|---|---|
+| Tool Used | Gemini|
+| Input | Final Refined Prompt |
+| Generation Type | Text-to-Image |
+| Output | AI-generated sunset landscape |
+## 6.Comparison table:
+
+| No. | Elements               | Original Image                                         | Generated Image                                                    |
+| --- | ---------------------- | ------------------------------------------------------ | ------------------------------------------------------------------ |
+| 1   | **Objects / Subjects** | A single green tree in a wheat field.                  | A larger, detailed green tree in a wheat field.                    |
+| 2   | **Color**              | Golden yellow, orange, green and blue.                 | Brighter golden yellow, deep green, cyan, orange and blue.         |
+| 3   | **Textures**           | Natural wheat, tree leaves and soft clouds.            | More detailed wheat grains, dense leaves and textured clouds.      |
+| 4   | **Lighting**           | Warm sunset light coming from the left.                | Brighter golden sunlight with stronger highlights.                 |
+| 5   | **Background**         | Open agricultural field and colourful sky.             | Wider agricultural landscape with distant fields and dramatic sky. |
+| 6   | **Composition**        | Tree positioned near the centre with more sky visible. | Large central tree with a more prominent foreground.               |
+| 7   | **Reflection**         | No visible reflection.                                 | No visible reflection.                                             |
+| 8   | **Style**              | Natural landscape photography.                         | Cinematic and enhanced photorealistic landscape.                   |
+| 9   | **Model**              | Original real-world photographic appearance.           | AI-generated realistic landscape appearance.                       |
+| 10  | **Perspective**        | Wide landscape view.                                   | Wider panoramic landscape view.                                    |
+
+
+**Conclusion:** The image represents a peaceful sunset landscape. Its main visual attraction is the contrast between the golden wheat field, green tree and colourful blue-orange sky.
